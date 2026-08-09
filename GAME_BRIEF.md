@@ -1,61 +1,43 @@
-# MoneyBot: Buy Assets — Game Brief
+# MoneyBot Asset Auction — Game Brief
 
-## 1. Game Snapshot
-- **Title:** MoneyBot: Buy Assets
-- **One-line pitch:** Turn a fictional paycheck into resilient cashflow before twelve months run out.
-- **Target player:** Teens and adults learning the difference between assets, cash, and risky concentration.
-- **Session length:** 3–5 minutes
-- **Platform:** Mobile first, desktop supported
-- **Status:** Production candidate
+## Snapshot
+- **Pitch:** Inspect fictional cashflow assets, bid under pressure, and build a portfolio without overpaying.
+- **Player:** Teens and adults learning valuation, yield, liquidity, and debt.
+- **Session:** 3–5 minutes; mobile first.
+- **Status:** Playable production candidate.
 
-## 2. Money Concept
-- **Primary concept:** Investing, cashflow, diversification, emergency reserves
-- **Learning through play:** Assets generate income, but liquidity and diversification protect the portfolio from events.
-- **Rewarded behavior:** Preserve a cash buffer, buy complementary assets, reinvest cashflow.
-- **Corrected misconception:** Buying the highest-return asset is not automatically the best move.
+## Money concept
+A good asset becomes a bad deal at the wrong price. Claimed revenue is not net cashflow. The player pays to reveal hidden operating costs, watches yield compress as bids rise, chooses cash or financing, and learns that passing can be the best move.
 
-## 3. Core Loop
-> The player collects monthly income, chooses an asset or reserve action, then absorbs a market event while trying to make passive income cover expenses.
+## Core loop
+> Read the pitch, inspect the numbers, bid against two rivals, then absorb the financial consequences before the next lot.
 
-## 4. Controls
-- Mobile: Large tap targets for cards and actions.
-- Desktop: Mouse plus 1–5 shortcuts; Enter advances.
-- Accessibility: Semantic controls, visible focus, reduced motion, live announcements.
+## Systems
+- Eight distinct lots with claimed income, hidden costs, true value, risk, and post-sale shocks.
+- Real-time opponents: Maya bids on value; Rex chases hype.
+- Cash bidding and 40%-down financing with ongoing debt service.
+- Portfolio cashflow, net worth, debt, diversification, score, and A–D final grade.
+- Win condition is an A-grade resilient portfolio; loss is a weak/insolvent portfolio.
 
-## 5. Systems
-- **Scoring:** Net worth, passive income, reserves, diversification, and streak.
-- **Progression:** Twelve increasingly volatile months.
-- **Win:** Passive income reaches monthly expenses with positive net worth.
-- **Loss:** Cash drops below zero, or the twelve-month goal is missed.
-- **Replay:** Best score, randomized events, asset mix, mastery rating.
+## Controls
+- Tap/click Inspect, Bid, Finance, or Pass.
+- Keyboard: `1` Inspect, `2` Bid, `3` Finance, `4` Pass.
+- 44px+ targets, visible focus, semantic controls, reduced-motion support.
 
-## 6. MoneyBot Brand
-- **Mascot role:** Coach
-- **Colors:** MoneyBot green, ink, blue, gold, restrained red
-- **Signature moment:** The compound engine lights up when passive income covers expenses.
-- **Assets:** Official MoneyBot avatar and brand-kit SVGs.
+## Brand and presentation
+- Official MoneyBot avatar is the auction coach.
+- Visual identity: physical auction board, paper lot sheets, bidder paddles, ink/cream/green palette—not generic glass cards.
+- Feedback: bidder-paddle movement, timer pressure, hammer outcomes, SFX, yield/price verdicts.
 
-## 7. Screens
-Start/onboarding, gameplay, pause, monthly outcome, win/loss, restart.
+## Screens
+Start/onboarding, live auction, settlement, portfolio strip, final verdict, restart.
 
-## 8. Polish Targets
-Particle bursts, score popovers, haptics, modal transitions, animated HUD, background motion, mascot reaction, progress meter, synthesized SFX.
-
-## 9. Technical Plan
-- Files: `index.html`, `style.css`, `game.js`, installed brand kit.
-- State: Plain immutable-friendly game state with deterministic transaction helpers.
-- Rendering: Semantic DOM/CSS; no framework.
-- Responsive: 390×844 baseline with wider desktop shell.
-- Tests: Syntax checks, source assertions, browser playthrough, QA script.
-
-## 10. Done Criteria
-- [ ] Loads in browser
-- [ ] Works at mobile viewport
-- [ ] Complete game loop
-- [ ] Win/loss/restart states
-- [ ] Mechanical financial concept
-- [ ] MoneyBot branding
-- [ ] No placeholders
-- [ ] No console errors
-- [ ] Independent review
-- [ ] Known issues documented
+## Done criteria
+- [x] Complete auction loop
+- [x] Financial mechanic is inseparable from play
+- [x] Rival bidding and timer pressure
+- [x] Inspect, cash bid, financing, and pass decisions
+- [x] Mobile browser playthrough
+- [x] Win/loss grading and replay
+- [x] No console errors in tested flow
+- [ ] Codex challenge (blocked by unavailable authentication)

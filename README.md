@@ -1,29 +1,29 @@
-# MoneyBot: Buy Assets
+# MoneyBot Asset Auction
 
-A mobile-first financial-literacy game about converting fictional income into resilient cashflow while maintaining liquidity and diversification.
+A real-time financial-literacy auction game. Inspect hidden costs, compete with two bidders, finance selectively, and learn why a good asset becomes a bad deal at the wrong price.
 
-## Play
-
-Open `index.html` or run:
+## Play locally
 
 ```bash
 python3 -m http.server 8080
 ```
 
-## Learning model
+## Mechanics
 
-- Assets add fictional monthly cashflow.
-- Cash reserves absorb surprise expenses.
-- Diversification reduces dependence on one outcome.
-- The highest projected return is not always the most resilient choice.
-
-All values are fictional and simplified for education. This is not investment advice.
+- Eight fictional cashflow assets
+- Hidden operating costs and true yields
+- Value-driven and hype-driven rival bidders
+- Cash purchases or 40%-down financing
+- Debt service, asset shocks, portfolio cashflow, net worth, and final grade
+- Passing is a scored strategic action when auction prices exceed value
 
 ## Controls
 
-- Tap/click asset cards.
-- Keyboard: `1`–`4` buys an asset, `5` holds reserve, `Escape` pauses.
+- Tap/click the auction controls
+- Keyboard: `1` inspect, `2` bid, `3` finance, `4` pass
+
+All values are fictional and simplified for educational play. Not investment advice.
 
 ## Attribution
 
-This is a clean MoneyBot implementation inspired by the MIT-licensed educational project [Eeman1113/Invest](https://github.com/Eeman1113/Invest). Its original license is preserved in `LICENSE-SOURCE-Invest.txt`. MoneyBot game code and visual presentation were rebuilt from scratch using the MoneyBot game brand kit.
+The original prototype began as a clean-room MoneyBot reinterpretation inspired by the MIT-licensed [Eeman1113/Invest](https://github.com/Eeman1113/Invest). The current Asset Auction design and implementation are original. The source project's license remains in `LICENSE-SOURCE-Invest.txt`.
