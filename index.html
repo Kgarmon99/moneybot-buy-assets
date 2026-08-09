@@ -29,8 +29,8 @@
     <div class="room-heading"><div><span class="kicker">LIVE AUCTION</span><h2 id="lotName">Loading lot…</h2></div><div id="timer" class="timer" aria-label="Auction time remaining">12.0</div></div>
 
     <div class="rival-row" aria-label="Competing bidders">
-      <article id="rivalMaya"><span class="paddle">17</span><div><b>Maya</b><small>Value buyer</small></div><strong id="mayaBudget">$9,200</strong></article>
-      <article id="rivalRex"><span class="paddle">42</span><div><b>Rex</b><small>Chases hype</small></div><strong id="rexBudget">$11,000</strong></article>
+      <article id="rivalMaya"><span class="paddle">17</span><div><b>Maya</b><small id="mayaTell">Value buyer</small></div><strong id="mayaBudget">$9,200</strong></article>
+      <article id="rivalRex"><span class="paddle">42</span><div><b>Rex</b><small id="rexTell">Chases hype</small></div><strong id="rexBudget">$11,000</strong></article>
     </div>
 
     <section class="lot-card" id="lotCard" aria-live="polite">
@@ -41,18 +41,29 @@
         <div class="numbers">
           <div><span>Current bid</span><strong id="bidValue">$2,000</strong></div>
           <div><span>Claimed income</span><strong id="claimValue">$420/mo</strong></div>
-          <div class="locked" id="costCell"><span>Hidden costs</span><strong id="costValue">INSPECT</strong></div>
-          <div class="locked" id="yieldCell"><span>True yield</span><strong id="yieldValue">INSPECT</strong></div>
+          <div class="locked" id="costCell"><span>Operating costs</span><strong id="costValue">UNKNOWN</strong></div>
+          <div class="locked" id="yieldCell"><span>Live yield</span><strong id="yieldValue">ESTIMATE</strong></div>
         </div>
         <div class="bid-status" id="bidStatus"><span>Highest bidder</span><strong id="leaderValue">House</strong></div>
       </div>
     </section>
 
+    <section class="inspection-desk" aria-label="Deal inspection">
+      <div class="inspection-heading"><strong>Choose 2 inspections</strong><span id="inspectionCredits">2 credits</span></div>
+      <div class="inspection-buttons">
+        <button data-inspect="income"><b>Income</b><small>Verify collections</small></button>
+        <button data-inspect="costs"><b>Costs</b><small>Find the drag</small></button>
+        <button data-inspect="risk"><b>Risk</b><small>Reveal downside</small></button>
+      </div>
+    </section>
+    <section class="ceiling-desk" aria-label="Personal bid ceiling">
+      <div><span>Your walk-away price</span><strong id="ceilingValue">$2,500</strong></div>
+      <div class="ceiling-controls"><button id="ceilingDown" aria-label="Lower bid ceiling">−</button><button id="suggestCeiling">MoneyBot estimate</button><button id="ceilingUp" aria-label="Raise bid ceiling">+</button></div>
+    </section>
     <section class="auction-controls" aria-label="Auction actions">
-      <button id="inspectBtn" class="inspect"><span>1</span><b>Inspect deal</b><small id="inspectCost">Costs $150</small></button>
-      <button id="bidBtn" class="bid"><span>2</span><b id="bidButtonText">Bid $2,250</b><small>Raise the paddle</small></button>
-      <button id="financeBtn" class="finance"><span>3</span><b>Finance bid</b><small>40% down · debt costs cashflow</small></button>
-      <button id="passBtn" class="pass"><span>4</span><b>Pass</b><small>Keep your cash</small></button>
+      <button id="bidBtn" class="bid"><span>1</span><b id="bidButtonText">Bid $2,250</b><small id="bidHint">Below your ceiling</small></button>
+      <button id="financeBtn" class="finance"><span>2</span><b>Finance bid</b><small>40% down · debt costs cashflow</small></button>
+      <button id="passBtn" class="pass"><span>3</span><b>Pass</b><small>Keep your cash</small></button>
     </section>
     <p class="lesson" id="coachText" aria-live="polite">The pitch is free. The numbers cost $150. Price is not value.</p>
   </section>
@@ -81,6 +92,17 @@
 
 <section class="modal" id="gameResultModal" role="dialog" aria-modal="true" aria-labelledby="gameResultTitle">
   <div class="modal-card final-card"><img src="assets/moneybot/assets/moneybot-logo-avatar.png" alt="MoneyBot"><span class="kicker" id="finalKicker">AUCTION CLOSED</span><h2 id="gameResultTitle">Portfolio verdict</h2><p id="gameResultText"></p><div id="gameResultStats" class="result-numbers"></div><div id="grade" class="grade">B</div><button id="restartBtn" class="start-button">Run another auction</button></div>
+</section>
+
+<section class="modal" id="stressModal" role="dialog" aria-modal="true" aria-labelledby="stressTitle">
+  <div class="modal-card stress-card">
+    <span class="kicker">FINAL STRESS TEST</span>
+    <h2 id="stressTitle">The economy just turned.</h2>
+    <p id="stressIntro">Your portfolio must survive three recession shocks.</p>
+    <div class="stress-meter"><span>Portfolio resilience</span><div><i id="stressFill"></i></div><strong id="stressValue">100%</strong></div>
+    <div id="stressEvents" class="stress-events"></div>
+    <button id="runStressBtn" class="start-button">Run the stress test</button>
+  </div>
 </section>
 
 <div id="toastLayer" class="toast-layer" aria-live="polite"></div>

@@ -11,16 +11,18 @@ python3 -m http.server 8080
 ## Mechanics
 
 - Eight fictional cashflow assets
-- Hidden operating costs and true yields
-- Value-driven and hype-driven rival bidders
+- Two-of-three inspections: verify income, operating costs, or downside risk
+- A personal walk-away ceiling and live yield that changes with every bid
+- Value-driven and hype-driven rivals with visible bidding tells
+- Auctioneer voice, hammer feedback, and capped last-second extensions
 - Cash purchases or 40%-down financing
-- Debt service, asset shocks, portfolio cashflow, net worth, and final grade
-- Passing is a scored strategic action when auction prices exceed value
+- A three-shock recession test measuring portfolio resilience
+- Debt service, concentration risk, net worth, cashflow, and final grade
 
 ## Controls
 
 - Tap/click the auction controls
-- Keyboard: `1` inspect, `2` bid, `3` finance, `4` pass
+- Keyboard: `Q/W/E` inspect income/costs/risk; `1` bid, `2` finance, `3` pass
 
 All values are fictional and simplified for educational play. Not investment advice.
 
