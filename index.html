@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#08120d">
   <meta name="description" content="MoneyBot Asset Auction — inspect deals, outbid rivals, and build durable cashflow.">
   <link rel="icon" type="image/png" href="assets/moneybot/assets/moneybot-logo-avatar.png">
@@ -27,13 +27,14 @@
 
   <section class="auction-room">
     <div class="room-heading"><div><span class="kicker">LIVE AUCTION</span><h2 id="lotName">Loading lot…</h2></div><div id="timer" class="timer" aria-label="Auction time remaining">12.0</div></div>
+    <div class="auctioneer-line" id="auctioneerLine" aria-live="polite">Welcome to the auction.</div>
 
     <div class="rival-row" aria-label="Competing bidders">
       <article id="rivalMaya"><span class="paddle">17</span><div><b>Maya</b><small id="mayaTell">Value buyer</small></div><strong id="mayaBudget">$9,200</strong></article>
       <article id="rivalRex"><span class="paddle">42</span><div><b>Rex</b><small id="rexTell">Chases hype</small></div><strong id="rexBudget">$11,000</strong></article>
     </div>
 
-    <section class="lot-card" id="lotCard" aria-live="polite">
+    <section class="lot-card" id="lotCard">
       <div class="lot-art" id="lotArt" data-kind="rental"><span id="lotMonogram">DH</span><i></i><i></i><i></i></div>
       <div class="lot-copy">
         <div class="lot-meta"><span id="lotType">RENTAL</span><span id="lotCondition">CLASS B</span></div>
@@ -65,7 +66,7 @@
       <button id="financeBtn" class="finance"><span>2</span><b>Finance bid</b><small>40% down · debt costs cashflow</small></button>
       <button id="passBtn" class="pass"><span>3</span><b>Pass</b><small>Keep your cash</small></button>
     </section>
-    <p class="lesson" id="coachText" aria-live="polite">The pitch is free. The numbers cost $150. Price is not value.</p>
+    <p class="lesson" id="coachText" aria-live="polite">You get two checks. Price is not value.</p>
   </section>
 
   <section class="portfolio">
@@ -81,6 +82,7 @@
     <h2 id="startTitle">Don’t buy the pitch.<br>Buy the cashflow.</h2>
     <p>Eight lots. Two rivals. Inspect the hidden costs, bid below value, and finish with a resilient portfolio.</p>
     <div class="rules"><div><b>Inspect</b><span>Reveal real income and risk.</span></div><div><b>Bid</b><span>Pay less than the asset is worth.</span></div><div><b>Pass</b><span>Cash beats a bad deal.</span></div></div>
+    <div id="startOptions" class="start-options"></div>
     <button id="startBtn" class="start-button">Enter the auction</button>
     <small>Fictional educational simulation. Not investment advice.</small>
   </div>
@@ -100,7 +102,7 @@
     <h2 id="stressTitle">The economy just turned.</h2>
     <p id="stressIntro">Your portfolio must survive three recession shocks.</p>
     <div class="stress-meter"><span>Portfolio resilience</span><div><i id="stressFill"></i></div><strong id="stressValue">100%</strong></div>
-    <div id="stressEvents" class="stress-events"></div>
+    <div id="stressEvents" class="stress-events" aria-live="polite"></div>
     <button id="runStressBtn" class="start-button">Run the stress test</button>
   </div>
 </section>

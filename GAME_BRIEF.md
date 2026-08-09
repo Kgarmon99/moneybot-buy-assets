@@ -21,7 +21,7 @@ A good asset becomes a bad deal at the wrong price. Claimed revenue is not net c
 
 ## Controls
 - Tap/click Inspect, Bid, Finance, or Pass.
-- Keyboard: `1` Inspect, `2` Bid, `3` Finance, `4` Pass.
+- Keyboard: `Q/W/E` inspect income/costs/risk; `1` bid, `2` finance, `3` pass.
 - 44px+ targets, visible focus, semantic controls, reduced-motion support.
 
 ## Brand and presentation

@@ -8,7 +8,7 @@
   const assetBase = "assets/moneybot/assets/";
 
   const assets = {
-    mascotAvatar: "assets/moneybot-logo-avatar.png",
+    mascotAvatar: `${assetBase}moneybot-logo-avatar.png`,
     coinGreen: `${assetBase}game-coin-green.svg`,
     coinGold: `${assetBase}game-coin-gold.svg`,
     obstacleDebt: `${assetBase}game-obstacle-debt.svg`,
