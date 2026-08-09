@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="MoneyBot: Buy Assets — a fast financial literacy game about cashflow, reserves, and diversification.">
+  <link rel="icon" type="image/png" href="assets/moneybot/assets/moneybot-logo-avatar.png">
+  <title>MoneyBot: Buy Assets</title>
+  <link rel="stylesheet" href="assets/moneybot/moneybot-game.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/moneybot/moneybot-game-kit.js"></script>
+</head>
+<body>
+  <main class="shell" aria-label="MoneyBot Buy Assets game">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/moneybot/assets/moneybot-logo-avatar.png" alt="MoneyBot coach">
+        <div><span>MoneyBot arcade</span><h1>Buy Assets</h1></div>
+      </div>
+      <button id="pauseBtn" class="icon-btn" type="button" aria-label="Pause game">Ⅱ</button>
+    </header>
+
+    <section class="hud" aria-label="Portfolio dashboard">
+      <article><span>Cash</span><strong id="cashValue">$3,000</strong></article>
+      <article><span>Cashflow</span><strong id="incomeValue">$0/mo</strong></article>
+      <article><span>Goal</span><strong id="goalValue">$1,000</strong></article>
+      <article><span>Net worth</span><strong id="worthValue">$3,000</strong></article>
+    </section>
+
+    <section class="month-band">
+      <div><span id="monthLabel">Month 1 of 12</span><strong id="phaseLabel">Build your base</strong></div>
+      <div class="meter"><i id="monthFill"></i></div>
+    </section>
+
+    <section class="coach" aria-live="polite">
+      <img src="assets/moneybot/assets/moneybot-logo-avatar.png" alt="">
+      <p id="coachText">Keep a reserve. Then buy assets that pay you every month.</p>
+    </section>
+
+    <section class="event-card" id="eventCard" aria-live="polite">
+      <div class="event-icon" id="eventIcon" aria-hidden="true">↗</div>
+      <div><span id="eventType">PAYDAY</span><h2 id="eventTitle">Income received</h2><p id="eventText">Your fictional paycheck added $1,600.</p></div>
+    </section>
+
+    <section class="portfolio-strip" aria-label="Owned assets">
+      <div><span>Diversity</span><strong id="diversityValue">0 types</strong></div>
+      <div><span>Reserve</span><strong id="reserveValue">1.9 months</strong></div>
+      <div><span>Streak</span><strong id="streakValue">0</strong></div>
+      <div><span>Score</span><strong id="scoreValue">0</strong></div>
+    </section>
+
+    <section class="assets" aria-labelledby="marketTitle">
+      <div class="section-title"><div><span>Asset market</span><h2 id="marketTitle">Choose one move</h2></div><small>Keys 1–5</small></div>
+      <div id="assetGrid" class="asset-grid"></div>
+    </section>
+
+    <section class="owned" aria-labelledby="ownedTitle">
+      <div class="section-title"><div><span>Your engine</span><h2 id="ownedTitle">Owned assets</h2></div></div>
+      <div id="ownedGrid" class="owned-grid"><p class="empty">No assets yet. Protect some cash, then start the engine.</p></div>
+    </section>
+
+    <footer><button id="restartBtn" class="secondary" type="button">Restart</button><button id="soundBtn" class="secondary" type="button" aria-pressed="true">Sound on</button></footer>
+  </main>
+
+  <section class="modal open" id="startModal" role="dialog" aria-modal="true" aria-labelledby="startTitle">
+    <div class="modal-card">
+      <img class="hero-avatar" src="assets/moneybot/assets/moneybot-logo-avatar.png" alt="MoneyBot">
+      <p class="eyebrow">12-month asset sprint</p>
+      <h2 id="startTitle">Make money work for you.</h2>
+      <p>Turn fictional income into resilient cashflow. Keep a reserve, diversify, and make assets cover the $1,000 monthly goal.</p>
+      <div class="mini-rule"><strong>Win:</strong> reach $1,000 monthly cashflow before month 12.</div>
+      <button id="startBtn" class="primary" type="button">Start buying assets</button>
+      <small>Educational simulation using fictional values. Not investment advice.</small>
+    </div>
+  </section>
+
+  <section class="modal" id="resultModal" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+    <div class="modal-card">
+      <img class="hero-avatar" src="assets/moneybot/assets/moneybot-logo-avatar.png" alt="MoneyBot">
+      <p class="eyebrow" id="resultEyebrow">Run complete</p>
+      <h2 id="resultTitle">Cashflow engine online.</h2>
+      <p id="resultText"></p>
+      <div id="resultStats" class="result-stats"></div>
+      <button id="againBtn" class="primary" type="button">Play again</button>
+    </div>
+  </section>
+
+  <section class="modal" id="pauseModal" role="dialog" aria-modal="true" aria-labelledby="pauseTitle">
+    <div class="modal-card"><p class="eyebrow">Paused</p><h2 id="pauseTitle">Your assets can wait.</h2><p>Cashflow resumes when you do.</p><button id="resumeBtn" class="primary" type="button">Resume</button></div>
+  </section>
+
+  <div id="toastLayer" class="toast-layer" aria-live="polite"></div>
+  <script src="game.js"></script>
+</body>
+</html>
